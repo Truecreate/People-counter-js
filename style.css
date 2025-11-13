@@ -1,0 +1,43 @@
+body {
+    background-image: url(images/Station_2.jpg);
+    background-size: cover;
+    background-repeat: repeat;
+    font-family: "Orbitron", sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: wheat;
+}
+
+h2{
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: wheat;
+}
+
+.Increment-btn {
+    font-family:"Orbitron", sans-serif;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 15px 60px;
+    border: none;
+    border-radius: 7px;
+    color: wheat;
+    background: maroon;
+    cursor: pointer;
+}
+
+.green{
+    margin-top: 20px;
+    background: green;
+}
+
+#save-el{
+    color: red;
+    font-size: 20px;
+}
